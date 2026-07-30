@@ -1,0 +1,698 @@
+{
+  "_readme": "Structured content for the 23-day journey. Each entry is one day. Every text field is bilingual: { \"en\": ..., \"hi\": ... }. 'source' must name a real, checkable reference (e.g. 'Sahih al-Bukhari 6203') or be null while a day is still a placeholder — never leave a fabricated citation here. Days marked isPlaceholder: true have not been reviewed/finalized yet and must be replaced before release. To ship a content-only change: edit this file, then a developer rebuilds and re-uploads the app (no code changes needed).",
+  "days": [
+    {
+      "day": 1,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Al-Amin — The Trusted One",
+        "hi": "अल-अमीन — भरोसे वाला"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story for Day 1 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 1 की अंतिम सीरत कहानी यहाँ आएगी, एक वास्तविक और सत्यापन-योग्य स्रोत के साथ।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: the cave that waited.",
+        "hi": "कल: वह गुफा जो प्रतीक्षा करती रही।"
+      }
+    },
+    {
+      "day": 2,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "The Cave That Waited",
+        "hi": "वह गुफा जो प्रतीक्षा करती रही"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story for Day 2 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 2 की अंतिम सीरत कहानी यहाँ आएगी, एक वास्तविक और सत्यापन-योग्य स्रोत के साथ।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: ten years, not one harsh word.",
+        "hi": "कल: दस साल, एक भी कठोर शब्द नहीं।"
+      }
+    },
+    {
+      "day": 3,
+      "phase": "safar",
+      "isPlaceholder": false,
+      "title": {
+        "en": "Ten Years, Not One Harsh Word",
+        "hi": "दस साल, एक भी कठोर शब्द नहीं"
+      },
+      "source": {
+        "en": "Sahih al-Bukhari 6038; Sahih Muslim 2309",
+        "hi": "सहीह अल-बुख़ारी 6038; सहीह मुस्लिम 2309"
+      },
+      "story": {
+        "en": "Anas ibn Malik was a boy of ten when his mother brought him to serve the Prophet ﷺ. He stayed by his side for the next ten years. Anas would say, much later, as an old man: \"He never said 'uff' to me. He never asked me, 'Why did you do that?' or 'Why didn't you do this?'\"",
+        "hi": "प्लेसहोल्डर — इस हदीस का अंतिम हिंदी अनुवाद यहाँ आएगा।"
+      },
+      "heartLine": {
+        "en": "Before he ﷺ was a prophet to nations, he was patient with a child. Perhaps love begins exactly there.",
+        "hi": "प्लेसहोल्डर — दिल के लिए पंक्ति का हिंदी अनुवाद यहाँ आएगा।"
+      },
+      "reflection": {
+        "en": "Think of someone patient with you when you didn't deserve it. What did that feel like?",
+        "hi": "प्लेसहोल्डर — चिंतन प्रश्न का हिंदी अनुवाद यहाँ आएगा।"
+      },
+      "amal": {
+        "en": "Today, let one small mistake — yours or someone else's — pass without comment.",
+        "hi": "प्लेसहोल्डर — अमल का हिंदी अनुवाद यहाँ आएगा।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: the way he ﷺ walked into a room.",
+        "hi": "कल: जिस तरह वह ﷺ किसी कमरे में प्रवेश करते थे।"
+      }
+    },
+    {
+      "day": 4,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 4 — untitled",
+        "hi": "दिन 4 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 4 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 4 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 5 awaits.",
+        "hi": "कल: दिन 5 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 5,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 5 — untitled",
+        "hi": "दिन 5 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 5 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 5 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 6 awaits.",
+        "hi": "कल: दिन 6 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 6,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 6 — untitled",
+        "hi": "दिन 6 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 6 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 6 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 7 awaits.",
+        "hi": "कल: दिन 7 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 7,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 7 — untitled",
+        "hi": "दिन 7 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 7 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 7 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 8 awaits.",
+        "hi": "कल: दिन 8 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 8,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 8 — untitled",
+        "hi": "दिन 8 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 8 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 8 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 9 awaits.",
+        "hi": "कल: दिन 9 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 9,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 9 — untitled",
+        "hi": "दिन 9 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 9 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 9 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 10 awaits.",
+        "hi": "कल: दिन 10 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 10,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 10 — untitled",
+        "hi": "दिन 10 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 10 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 10 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 11 awaits.",
+        "hi": "कल: दिन 11 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 11,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 11 — untitled",
+        "hi": "दिन 11 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 11 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 11 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 12 awaits.",
+        "hi": "कल: दिन 12 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 12,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 12 — untitled",
+        "hi": "दिन 12 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 12 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 12 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 13 awaits.",
+        "hi": "कल: दिन 13 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 13,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 13 — untitled",
+        "hi": "दिन 13 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 13 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 13 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 14 awaits.",
+        "hi": "कल: दिन 14 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 14,
+      "phase": "safar",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 14 — untitled",
+        "hi": "दिन 14 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 14 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 14 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 15 awaits.",
+        "hi": "कल: दिन 15 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 15,
+      "phase": "amal",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 15 — untitled",
+        "hi": "दिन 15 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 15 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 15 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 16 awaits.",
+        "hi": "कल: दिन 16 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 16,
+      "phase": "amal",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 16 — untitled",
+        "hi": "दिन 16 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 16 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 16 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 17 awaits.",
+        "hi": "कल: दिन 17 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 17,
+      "phase": "amal",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 17 — untitled",
+        "hi": "दिन 17 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 17 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 17 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 18 awaits.",
+        "hi": "कल: दिन 18 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 18,
+      "phase": "amal",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 18 — untitled",
+        "hi": "दिन 18 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 18 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 18 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 19 awaits.",
+        "hi": "कल: दिन 19 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 19,
+      "phase": "amal",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 19 — untitled",
+        "hi": "दिन 19 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 19 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 19 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 20 awaits.",
+        "hi": "कल: दिन 20 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 20,
+      "phase": "amal",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 20 — untitled",
+        "hi": "दिन 20 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 20 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 20 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 21 awaits.",
+        "hi": "कल: दिन 21 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 21,
+      "phase": "amal",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 21 — untitled",
+        "hi": "दिन 21 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 21 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 21 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 22 awaits.",
+        "hi": "कल: दिन 22 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 22,
+      "phase": "taalluq",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 22 — untitled",
+        "hi": "दिन 22 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 22 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 22 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "Tomorrow: Day 23 awaits.",
+        "hi": "कल: दिन 23 की प्रतीक्षा है।"
+      }
+    },
+    {
+      "day": 23,
+      "phase": "taalluq",
+      "isPlaceholder": true,
+      "title": {
+        "en": "Day 23 — untitled",
+        "hi": "दिन 23 — शीर्षक लंबित"
+      },
+      "source": null,
+      "story": {
+        "en": "PLACEHOLDER — finalized Seerah story/hadith moment for Day 23 goes here, with a real, checkable source.",
+        "hi": "प्लेसहोल्डर — दिन 23 की अंतिम कहानी यहाँ आएगी।"
+      },
+      "heartLine": {
+        "en": "PLACEHOLDER — one gentle line for the heart.",
+        "hi": "प्लेसहोल्डर — दिल के लिए एक कोमल पंक्ति।"
+      },
+      "reflection": {
+        "en": "PLACEHOLDER — a reflection question with no wrong answer.",
+        "hi": "प्लेसहोल्डर — एक चिंतन प्रश्न, जिसका कोई गलत उत्तर नहीं।"
+      },
+      "amal": {
+        "en": "PLACEHOLDER — one small, doable action for today.",
+        "hi": "प्लेसहोल्डर — आज के लिए एक छोटा, आसान अमल।"
+      },
+      "tomorrowHint": {
+        "en": "This is the final day of the journey.",
+        "hi": "यह यात्रा का अंतिम दिन है।"
+      }
+    }
+  ]
+}
