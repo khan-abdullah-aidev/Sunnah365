@@ -1,0 +1,44 @@
+name: Play Console daily stats
+
+on:
+  schedule:
+    - cron: "17 4 * * *" # every day 04:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency: play-stats-daily
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/play_stats/requirements.txt
+      - name: Build report
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          PLAY_GCS_BUCKET: ${{ vars.PLAY_GCS_BUCKET }}
+          PLAY_PACKAGE_NAME: com.sunnah365.learn
+        run: |
+          python tools/play_stats/daily_report.py --out report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Post to tracking issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Play Console daily stats"
+          num=$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+                  --jq ".[] | select(.title==\"$title\") | .number" | head -n1)
+          if [ -z "$num" ]; then
+            gh issue create --title "$title" \
+              --body "Daily Google Play Console report for Sunnah365 is posted here as comments. Subscribe to this issue to get it every day."
+            num=$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+                    --jq ".[] | select(.title==\"$title\") | .number" | head -n1)
+          fi
+          gh issue comment "$num" --body-file report.md
